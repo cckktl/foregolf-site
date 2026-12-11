@@ -3,22 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ForeGolf Support</title>
-<meta name="description" content="Support for ForeGolf, the iPhone app that records and analyzes your golf swing at the range: contact, and answers to common questions.">
+<title>ForeGolf: every swing at the range, recorded and traced</title>
+<meta name="description" content="ForeGolf is an iPhone app for the driving range. Put the phone on a tripod behind the ball and tap Start once: every swing is saved as its own clip, with the ball's flight and the club head's path drawn over the video.">
 <meta name="theme-color" content="#05080B">
-<link rel="alternate" hreflang="en" href="index.html">
-<link rel="alternate" hreflang="zh-Hant" href="zh-Hant/index.html">
+<link rel="canonical" href="https://cckktl.github.io/foregolf-site/">
+<link rel="alternate" hreflang="en" href="https://cckktl.github.io/foregolf-site/">
+<link rel="alternate" hreflang="zh-Hant" href="https://cckktl.github.io/foregolf-site/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://cckktl.github.io/foregolf-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ForeGolf">
+<meta property="og:title" content="ForeGolf: every swing at the range, recorded and traced">
+<meta property="og:description" content="Put your iPhone on a tripod behind the ball and tap Start once. Every swing is saved as its own clip, with the ball's flight drawn over the video.">
+<meta property="og:url" content="https://cckktl.github.io/foregolf-site/">
+<meta property="og:image" content="https://cckktl.github.io/foregolf-site/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="landing.css">
 </head>
 <body>
-<div class="wrap">
+<div class="wrap wide">
 
 <header class="site-header">
 <a class="brand" href="index.html"><img src="icon.png" alt="" width="36" height="36">ForeGolf</a>
 <nav class="site-nav" aria-label="Site">
-<a href="index.html" aria-current="page">Support</a>
+<a href="support.html">Support</a>
 <a href="privacy.html">Privacy Policy</a>
 <a class="lang" href="zh-Hant/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
 </nav>
@@ -26,65 +40,184 @@
 
 <main>
 
-<section class="hero">
-<img class="icon" src="icon.png" alt="ForeGolf app icon" width="88" height="88">
-<h1>Understand your swing</h1>
-<p>ForeGolf is an iPhone app for the practice range. Put your phone on a tripod behind you, aimed down the target line, and tap Start. Each swing is saved as its own clip.</p>
-<p>The analysis runs on the phone and shows the ball's flight, the club-head path and the phases of the swing. Your videos stay on the phone.</p>
+<section class="lead-hero">
+<div>
+<p class="label">iPhone app for the driving range</p>
+<h1><span>Set up once.</span><span>Then just hit.</span></h1>
+<p class="lead">ForeGolf records every swing at the range by itself, and draws the ball's flight and the club head's path over the video. All of it happens on your iPhone.</p>
+<div class="store">
+<!-- APP STORE LINK (placeholder): the app is not on the store yet. When it is, replace the
+     <span class="store-soon"> below with
+     <a class="store-link" href="https://apps.apple.com/app/idXXXXXXXXXX">Download on the App Store</a>
+     or with Apple's own badge artwork. -->
+<span class="store-soon">Coming to the App Store</span>
+<p class="needs">iPhone · iOS 18.2 or later · a tripod</p>
+</div>
+</div>
+<div class="shot">
+<img class="phone" src="img/trail-en.webp" width="660" height="1434" alt="A ForeGolf screen: a golfer at the top of the swing at a driving range, with the club head's path drawn over the video in blue, orange and green, and the ball's flight as a white line.">
+</div>
 </section>
 
-<section class="card" id="contact">
-<h2>Contact us</h2>
-<p>A question, a bug, or an idea: write to us.</p>
-<a class="button" href="mailto:kkchemaa@gmail.com">kkchemaa@gmail.com</a>
-<p class="note">In the app, Profile → Send feedback starts an email with your app version, phone model and iOS version filled in, which helps us find the problem. To attach a swing, open it and use ··· → Export Original Clip.</p>
+<section class="band" id="range">
+<p class="label">At the range</p>
+<h2>One tap for the whole bucket.</h2>
+<p class="intro">You don't walk back to the phone between shots, and you don't trim a long video afterwards.</p>
+
+<div class="range">
+<figure class="plan">
+<svg viewBox="0 46 440 190" role="img" aria-labelledby="plan-title">
+<title id="plan-title">Seen from above: the phone on a tripod straight behind the ball, about two driver lengths back, on the line to the target.</title>
+<rect x="262" y="56" width="92" height="124" rx="3" fill="#0B1913" stroke="rgba(255,255,255,0.14)"/>
+<text x="270" y="72">MAT</text>
+<line x1="66" y1="136" x2="418" y2="136" stroke="#8FBFA4" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M410 130 L420 136 L410 142" fill="none" stroke="#8FBFA4" stroke-width="1.5"/>
+<text class="ink" x="420" y="122" text-anchor="end">TARGET</text>
+<circle cx="308" cy="136" r="12" fill="#0B1913" stroke="#8FBFA4" stroke-width="1.5"/>
+<circle cx="308" cy="136" r="3.5" fill="#EDEAE3"/>
+<text class="on" x="308" y="112" text-anchor="middle">BALL</text>
+<g stroke="rgba(237,234,227,0.45)" stroke-width="1.5" stroke-linecap="round">
+<line x1="60" y1="136" x2="38" y2="136"/>
+<line x1="60" y1="136" x2="71" y2="117"/>
+<line x1="60" y1="136" x2="71" y2="155"/>
+</g>
+<rect x="55" y="122" width="10" height="28" rx="2.5" fill="#05080B" stroke="#EDEAE3" stroke-width="1.5"/>
+<text class="on" x="24" y="84">PHONE ON A TRIPOD</text>
+<text x="24" y="100">JUST BELOW WAIST HEIGHT</text>
+<g stroke="rgba(237,234,227,0.6)" stroke-width="1">
+<line x1="60" y1="196" x2="308" y2="196"/>
+<line x1="60" y1="190" x2="60" y2="202"/>
+<line x1="308" y1="190" x2="308" y2="202"/>
+</g>
+<text class="on" x="184" y="218" text-anchor="middle">ABOUT 2 DRIVER LENGTHS</text>
+</svg>
+<figcaption>Seen from above. ForeGolf is built for this one view, from straight behind the ball.</figcaption>
+</figure>
+
+<ol class="steps">
+<li>
+<div>
+<h3>Put the tripod behind the ball</h3>
+<p>Straight behind it, about two driver lengths back, just below waist height. On screen, put the ball in the ring and point the line at your target.</p>
+</div>
+</li>
+<li>
+<div>
+<h3>Tap Start once</h3>
+<p>That is the last time you touch the phone. ForeGolf records only when it sees a full swing.</p>
+</div>
+</li>
+<li>
+<div>
+<h3>Hit</h3>
+<p>Each swing is saved as its own short clip. The phone's light flashes once to tell you it has it.</p>
+</div>
+</li>
+</ol>
+</div>
 </section>
 
-<section id="questions">
-<h2>Questions</h2>
-<div class="faq">
+<section class="band" id="after">
+<p class="label">After each swing</p>
+<h2>What the video shows you.</h2>
+<p class="intro">The golfer in these screens is blacked out. In the app you see your own video.</p>
 
-<div>
-<h3>How do I set up the phone?</h3>
-<p>Put the phone on a tripod straight behind the ball, about two driver lengths back and just below waist height. In the camera, put the ball in the ring and point the line at your target; your whole swing should stay in frame. ForeGolf is built for this view from behind the ball.</p>
+<div class="screens">
+
+<article class="screen">
+<div class="shot"><img class="phone" loading="lazy" src="img/ballflight-en.webp" width="660" height="1434" alt="The analysis screen for swing 3 of 16: the ball's flight as a white line over the video, with direction 3.6 degrees left and launch 23 degrees."></div>
+<div class="text">
+<p class="label">Ball flight</p>
+<h3>Where the ball started</h3>
+<p>The ball's path is drawn over the video, with two numbers read from it.</p>
+<div class="readout" aria-hidden="true">
+<div><b class="left">← 3.6°</b><span>Direction</span></div>
+<div><b>23° <small>HIGH</small></b><span>Launch</span></div>
 </div>
-
-<div>
-<h3>How many swings are analyzed in a day?</h3>
-<p>Record as much as you like. 10 analyses a day are free and go to the day's first swings; later swings are saved as video only and marked "not analyzed". The count resets at midnight.</p>
+<p>Direction is how far left or right of your target line the ball set off. Launch is the angle it left the ground at.</p>
+<p class="fine">Not every ball can be followed. When one can't, the app says so and draws no line.</p>
 </div>
+</article>
 
-<div>
-<h3>What is a Day Pass?</h3>
-<p>A Day Pass gives unlimited analysis for 24 hours from the moment it starts. It costs US$2.99 (the App Store shows the price for your region), is paid through Apple's In-App Purchase, and does not renew by itself.</p>
-<p>A new install comes with 2 free Day Passes. Each one starts only when you tap Start, and they can be started within 30 days of getting them.</p>
+<article class="screen">
+<div class="shot"><img class="clip" loading="lazy" src="img/trail-detail.webp" width="634" height="800" alt="Close on the video: three coloured curves over the golfer show where the club head went."></div>
+<div class="text">
+<p class="label">Club-head trail</p>
+<h3>The path of the club head</h3>
+<p>One line through the whole swing, coloured by its three stretches.</p>
+<ul class="key">
+<li><i class="back"></i>Backswing</li>
+<li><i class="down"></i>Downswing</li>
+<li><i class="through"></i>Follow-through</li>
+</ul>
+<p style="margin-top:14px">Takeaway, top, impact and finish are marked on the timeline, so you can step straight to each.</p>
 </div>
+</article>
 
-<div>
-<h3>Can I analyze swings that were saved as video only?</h3>
-<p>Yes. While a Day Pass is active, open History and tap Analyze on a session or on a single swing, from any day. A Day Pass does not analyze by itself the swings recorded before it started.</p>
+<article class="screen">
+<div class="shot"><img class="phone" loading="lazy" src="img/keyframes-en.webp" width="660" height="1434" alt="Four stills side by side, labelled address, backswing, downswing and impact, with a dashed line at the head, a dotted line behind the hips and a blue line along the shaft."></div>
+<div class="text">
+<p class="label">Keyframes</p>
+<h3>Four moments, side by side</h3>
+<p>Address, backswing, downswing and impact, with lines to check your posture against.</p>
+<ul class="key">
+<li><i class="dash"></i>Your head at address (estimated)</li>
+<li><i class="dot"></i>The back of your hips at address (estimated)</li>
+<li><i class="shaft"></i>The shaft's angle to the ground</li>
+</ul>
 </div>
+</article>
 
-<div>
-<h3>How long does the analysis take?</h3>
-<p>Swings are analyzed one at a time. A recent iPhone takes under 10 seconds a swing; an older one can take 30 seconds or more, so a full session can take several minutes. Keep ForeGolf open while it works.</p>
+<article class="screen">
+<div class="shot"><img class="phone" loading="lazy" src="img/history-en.webp" width="660" height="1434" alt="The History screen for one day: a session of 16 swings, each row with the ball's direction and launch angle, and a count of balls that went left, straight and right."></div>
+<div class="text">
+<p class="label">History</p>
+<h3>The whole session on one page</h3>
+<p>Every ball's direction and launch angle in a list, with how many went left, straight and right.</p>
+<p>Mark the swings worth keeping as Favorites. Export a clip when you want it outside the app.</p>
 </div>
+</article>
 
-<div>
-<h3>Where are my swings stored?</h3>
-<p>Only on this iPhone and in its backup. There is no account and no cloud sync, and we cannot see your videos unless you send one to us. Deleting the app deletes the swings in it, so export the videos you want to keep first. More in the <a href="privacy.html">Privacy Policy</a>.</p>
 </div>
+</section>
 
+<section class="band" id="price">
+<p class="label">What it costs</p>
+<h2>Free to record. Pay only for a big day.</h2>
+<dl class="price">
 <div>
-<h3>Restoring a purchase, and refunds</h3>
-<p>Apple handles the payment. After a reinstall, tap Restore Purchases in the app. For a refund, ask Apple at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+<dt>Recording</dt>
+<dd><strong>Free, as much as you like</strong>Every swing is saved as a clip, analyzed or not.</dd>
 </div>
-
 <div>
-<h3>Which iPhones does it run on?</h3>
-<p>An iPhone with iOS 18.2 or later.</p>
+<dt>Analysis</dt>
+<dd><strong>10 swings a day, free</strong>They go to the day's first swings. Later ones are saved as video only and marked “not analyzed”. The count starts again at midnight.</dd>
 </div>
+<div>
+<dt>Day Pass</dt>
+<dd><strong>US$2.99 for 24 hours</strong>Every swing is analyzed from the moment the pass starts, and you can go back and analyze swings that were saved as video only. Paid once through Apple; it does not renew. The App Store shows the price for your region.</dd>
+</div>
+<div>
+<dt>New install</dt>
+<dd><strong>2 free Day Passes</strong>Each starts when you tap Start on it, any time in the first 30 days.</dd>
+</div>
+</dl>
+</section>
 
+<section class="band pair">
+<div id="privacy">
+<p class="label">Privacy</p>
+<h2>Your video stays on your phone.</h2>
+<p>The analysis runs on your iPhone. Your videos and results are never uploaded, and there is no account.</p>
+<p>The only thing the app sends is usage data, counts and categories of how it is used. You can switch that off, and it is never sent in Europe.</p>
+<p><a href="privacy.html">Read the Privacy Policy</a></p>
+</div>
+<div id="contact">
+<p class="label">Support</p>
+<h2>A question, a bug, an idea.</h2>
+<p>Write to us.</p>
+<p><a class="mail" href="mailto:kkchemaa@gmail.com">kkchemaa@gmail.com</a></p>
+<p><a href="support.html#questions">Common questions: setup, Day Pass, refunds</a></p>
 </div>
 </section>
 
@@ -93,8 +226,9 @@
 <footer class="site-footer">
 <span>© 2026 Keep Tossing Lab., Inc.</span>
 <nav aria-label="Footer">
-<a href="index.html">Support</a>
+<a href="support.html">Support</a>
 <a href="privacy.html">Privacy Policy</a>
+<a href="zh-Hant/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
 </nav>
 </footer>
 
